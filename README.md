@@ -28,7 +28,5 @@ Hi, I'm **Sanyam Ravne** — a **Java Backend & Full-Stack Developer** with hand
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Sanyam-prog-coder&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
----
-[![](https://komarev.com/ghpvc/?username=Sanyam-prog-coder&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
