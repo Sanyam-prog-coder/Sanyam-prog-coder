@@ -3,7 +3,7 @@ Hi, I'm **Sanyam Ravne** — a **Java Backend & Full-Stack Developer** with hand
 🏦 **Current Role:** Trainee Clerk in the **EDP & IT Department** at **Omprakash Deora People’s Co-Operative Bank Ltd. (ODPC Bank)**, Hingoli — managing core banking workflows, **NPCI/NACH** transaction processing, and **Ticket System**, **IMPS/UPI**, **KYC/CKYC**,**Sahakar** compliance.<br>
 💼 **Previous Experience:** Java Full Stack Developer Intern at **StartAHB Technologies**, building enterprise CRM modules with **Java, Spring Boot, Angular, Microservices, and MySQL**.<br>
 🎓 **Education:** Pursuing **MCA** at **Savitribai Phule Pune University (SPPU)** *(2026–2028)* | **BCA** Graduate from **Dr. Babasaheb Ambedkar Marathwada University** *(CGPA: 7.62)*.<br>
-🐧 **Environment:** Daily driving **Fedora Linux (GNOME)**, building concurrent Java network utilities, REST APIs, and FinTech tools.
+🐧 **Environment:** Daily driving **Fedora Linux**, building concurrent Java network utilities, REST APIs, and FinTech tools.
 
 ## 🚀 Featured Projects:
 - **[EduTrack – Student Management System](https://github.com/Sanyam-prog-coder/FullStack-Project):** Full-stack academic platform built with **Java, Spring Boot, and MongoDB**, featuring normalized schemas, JWT role-based access control, and query optimizations that reduced retrieval latency by **40%**.
