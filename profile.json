@@ -1,56 +1,28 @@
 {
   "username": "Sanyam-prog-coder",
-  "name": "Sanyam",
+  "name": "Sanyam Ravne",
   "accent": "#d7ff3c",
-  "roles": [
-    "C, C++ and Java",
-    "learning data structures",
-    "building projects"
-  ],
-  "chips": [
-    "@Sanyam-prog-coder",
-    "learning in public"
-  ],
+  "roles": ["FinTech developer", "Java / Spring Boot", "Banking IT"],
+  "chips": ["@Sanyam-prog-coder", "MCA @ SPPU"],
   "headlines": [
-    "I learn by writing code, one program at a time.",
-    "Repos: C_Programing, CPP_Programing, Java_Programing.",
-    "Currently working on data structures."
+    "Java, Spring Boot and Angular developer.",
+    "Banking IT at ODPC Bank: NPCI, UPI, IMPS, NACH.",
+    "Building concurrent Java network utilities.",
+    "Systems programming on Fedora Linux."
   ],
-  "about": "I write programs in C, C++ and Java and keep them in public repos. My repositories cover core language practice, data structures and industrial projects. I joined GitHub in October 2025 and I am building the habit of coding every day.",
-  "now": "practising data structures in C++ and Java.",
+  "about": "FinTech software developer with banking IT experience at ODPC Bank, Hingoli: core banking, NPCI/NACH, IMPS/UPI and KYC workflows. Former Java full stack intern at StartAHB Technologies. Pursuing MCA at SPPU (2026-2028). I build Java network tools, REST APIs and FinTech utilities on Fedora Linux.",
+  "now": "pursuing MCA at SPPU and building FinTech tools.",
   "links": [
-    {
-      "kind": "website",
-      "label": "GitHub",
-      "handle": "Sanyam-prog-coder",
-      "url": "https://github.com/Sanyam-prog-coder"
-    }
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/ravne-sanyam", "url": "https://linkedin.com/in/ravne-sanyam-86b478388/"},
+    {"kind": "website", "label": "LeetCode", "handle": "Sanyam_Ravne", "url": "https://leetcode.com/u/Sanyam_Ravne/"},
+    {"kind": "website", "label": "Email", "handle": "ravnesanyam@gmail.com", "url": "mailto:ravnesanyam@gmail.com"}
   ],
   "work_subtitle": "things I built",
   "projects": [
-    {
-      "repo": "C_Programing",
-      "description": "Programs written in the C language.",
-      "language": "C",
-      "language_color": "#555555"
-    },
-    {
-      "repo": "CPP_Programing",
-      "description": "Programs written in C++.",
-      "language": "C++",
-      "language_color": "#f34b7d"
-    },
-    {
-      "repo": "Java_Programing",
-      "description": "Programs written in Java.",
-      "language": "Java",
-      "language_color": "#b07219"
-    },
-    {
-      "repo": "Data_Structures",
-      "description": "Data structure implementations.",
-      "language": "C++",
-      "language_color": "#f34b7d"
-    }
-  ]
+    {"repo": "EduTrack", "url": "https://github.com/Sanyam-prog-coder/FullStack-Project", "description": "Student management system with Spring Boot, MongoDB and JWT role-based access.", "language": "Java", "language_color": "#b07219"},
+    {"repo": "Chat-Messenger", "url": "https://github.com/Sanyam-prog-coder/Projects", "description": "Multithreaded TCP chat app using thread pools and message queues.", "language": "Java", "language_color": "#b07219"},
+    {"repo": "Packer_UnPacker", "url": "https://github.com/Sanyam-prog-coder/Projects", "description": "Encrypted file compression utility with SHA-256, about 65% smaller.", "language": "Java", "language_color": "#b07219"},
+    {"repo": "Systems-Suite", "url": "https://github.com/Sanyam-prog-coder/Projects", "description": "Virtual file system, FTP server and memory inspector.", "language": "C++", "language_color": "#f34b7d"}
+  ],
+  "tools": ["java", "spring", "angular", "ts", "js", "html", "css", "c", "cpp", "py", "mysql", "mongodb", "postgres", "aws", "git", "github", "linux", "fedora", "postman"]
 }

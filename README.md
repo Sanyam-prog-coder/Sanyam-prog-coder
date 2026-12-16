@@ -1,13 +1,15 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Sanyam. C, C++ and Java / learning data structures / building projects.">
+  <img src="assets/hero.svg" width="100%" alt="Sanyam Ravne. FinTech developer / Java / Spring Boot / Banking IT.">
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="I learn by writing code, one program at a time. Repos: C_Programing, CPP_Programing, Java_Programing. Currently working on data structures. I write programs in C, C++ and Java and keep them in public repos. My repositories cover core language practice, data structures and industrial projects. I joined GitHub in October 2025 and I am building the habit of coding every day. Right now: practising data structures in C++ and Java.">
+  <img src="assets/about.svg" width="100%" alt="Java, Spring Boot and Angular developer. Banking IT at ODPC Bank: NPCI, UPI, IMPS, NACH. Building concurrent Java network utilities. Systems programming on Fedora Linux. FinTech software developer with banking IT experience at ODPC Bank, Hingoli: core banking, NPCI/NACH, IMPS/UPI and KYC workflows. Former Java full stack intern at StartAHB Technologies. Pursuing MCA at SPPU (2026-2028). I build Java network tools, REST APIs and FinTech utilities on Fedora Linux. Right now: pursuing MCA at SPPU and building FinTech tools.">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sanyam-prog-coder"><img src="assets/link-1.svg" width="96%" alt="GitHub Sanyam-prog-coder"></a>
+  <a href="https://linkedin.com/in/ravne-sanyam-86b478388/"><img src="assets/link-1.svg" width="32%" alt="LinkedIn in/ravne-sanyam"></a>
+  <a href="https://leetcode.com/u/Sanyam_Ravne/"><img src="assets/link-2.svg" width="32%" alt="LeetCode Sanyam_Ravne"></a>
+  <a href="mailto:ravnesanyam@gmail.com"><img src="assets/link-3.svg" width="32%" alt="Email ravnesanyam@gmail.com"></a>
 </p>
 
 <p align="center">
@@ -15,10 +17,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Sanyam-prog-coder/C_Programing"><img src="assets/project-1.svg" width="49%" alt="C_Programing: Programs written in the C language."></a>
-  <a href="https://github.com/Sanyam-prog-coder/CPP_Programing"><img src="assets/project-2.svg" width="49%" alt="CPP_Programing: Programs written in C++."></a>
-  <a href="https://github.com/Sanyam-prog-coder/Java_Programing"><img src="assets/project-3.svg" width="49%" alt="Java_Programing: Programs written in Java."></a>
-  <a href="https://github.com/Sanyam-prog-coder/Data_Structures"><img src="assets/project-4.svg" width="49%" alt="Data_Structures: Data structure implementations."></a>
+  <a href="https://github.com/Sanyam-prog-coder/FullStack-Project"><img src="assets/project-1.svg" width="49%" alt="EduTrack: Student management system with Spring Boot, MongoDB and JWT role-based access."></a>
+  <a href="https://github.com/Sanyam-prog-coder/Projects"><img src="assets/project-2.svg" width="49%" alt="Chat-Messenger: Multithreaded TCP chat app using thread pools and message queues."></a>
+  <a href="https://github.com/Sanyam-prog-coder/Projects"><img src="assets/project-3.svg" width="49%" alt="Packer_UnPacker: Encrypted file compression utility with SHA-256, about 65% smaller."></a>
+  <a href="https://github.com/Sanyam-prog-coder/Projects"><img src="assets/project-4.svg" width="49%" alt="Systems-Suite: Virtual file system, FTP server and memory inspector."></a>
+</p>
+
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, spring, angular, ts, js, html, css, c, cpp, py, mysql, mongodb, postgres, aws, git, github, linux, fedora, postman">
 </p>
 
 <p align="center">
