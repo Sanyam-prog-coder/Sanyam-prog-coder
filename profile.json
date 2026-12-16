@@ -1,0 +1,56 @@
+{
+  "username": "Sanyam-prog-coder",
+  "name": "Sanyam",
+  "accent": "#d7ff3c",
+  "roles": [
+    "C, C++ and Java",
+    "learning data structures",
+    "building projects"
+  ],
+  "chips": [
+    "@Sanyam-prog-coder",
+    "learning in public"
+  ],
+  "headlines": [
+    "I learn by writing code, one program at a time.",
+    "Repos: C_Programing, CPP_Programing, Java_Programing.",
+    "Currently working on data structures."
+  ],
+  "about": "I write programs in C, C++ and Java and keep them in public repos. My repositories cover core language practice, data structures and industrial projects. I joined GitHub in October 2025 and I am building the habit of coding every day.",
+  "now": "practising data structures in C++ and Java.",
+  "links": [
+    {
+      "kind": "website",
+      "label": "GitHub",
+      "handle": "Sanyam-prog-coder",
+      "url": "https://github.com/Sanyam-prog-coder"
+    }
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "C_Programing",
+      "description": "Programs written in the C language.",
+      "language": "C",
+      "language_color": "#555555"
+    },
+    {
+      "repo": "CPP_Programing",
+      "description": "Programs written in C++.",
+      "language": "C++",
+      "language_color": "#f34b7d"
+    },
+    {
+      "repo": "Java_Programing",
+      "description": "Programs written in Java.",
+      "language": "Java",
+      "language_color": "#b07219"
+    },
+    {
+      "repo": "Data_Structures",
+      "description": "Data structure implementations.",
+      "language": "C++",
+      "language_color": "#f34b7d"
+    }
+  ]
+}
